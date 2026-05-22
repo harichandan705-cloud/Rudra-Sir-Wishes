@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Sir — A Tribute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,500;1,400&family=Caveat:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  LOADING SCREEN                             -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-emblem">✦</div>
+      <div class="loader-text">Preparing a tribute…</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SCROLL PROGRESS BAR                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="scroll-progress"></div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  TICKER STRIP (like portfolio)              -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="ticker-wrap" id="ticker">
+    <div class="ticker-track">
+      <span>HAPPY BIRTHDAY SIR</span>
+      <span class="sep">✦</span>
+      <span>A TEACHER WHO CHANGED EVERYTHING</span>
+      <span class="sep">✦</span>
+      <span>NOTES THAT MADE SENSE</span>
+      <span class="sep">✦</span>
+      <span>GRATITUDE & RESPECT</span>
+      <span class="sep">✦</span>
+      <span>HAPPY BIRTHDAY SIR</span>
+      <span class="sep">✦</span>
+      <span>A TEACHER WHO CHANGED EVERYTHING</span>
+      <span class="sep">✦</span>
+      <span>NOTES THAT MADE SENSE</span>
+      <span class="sep">✦</span>
+      <span>GRATITUDE & RESPECT</span>
+      <span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  CURSOR GLOW                                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="cursor-glow"></div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  HERO SECTION                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Replace the src below with the teacher's actual portrait image path -->
+    <div class="hero-bg">
+      <img
+        src="teacher.jpg"
+        alt="Teacher Portrait"
+        class="hero-bg-img"
+        id="hero-img"
+        onerror="this.parentElement.style.background='linear-gradient(135deg,#0a1a12 0%,#0d2318 50%,#0a1a12 100%)'"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Floating particles canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Grain overlay -->
+    <div class="grain"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">— A student's tribute —</div>
+      <h1 class="hero-title reveal">
+        <span class="line-1">Happy</span>
+        <span class="line-2">Birthday</span>
+        <span class="line-3 gold">Sir.</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Thank you for making learning feel simpler,<br />inspiring, and meaningful.
+      </p>
+      <div class="hero-divider reveal"></div>
+      <div class="scroll-cue reveal">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+
+    <!-- Floating info cards (inspired by portfolio's code cards) -->
+    <div class="hero-card card-left reveal-card">
+      <div class="card-label">// this_year</div>
+      <div class="card-value">First class → life changed</div>
+    </div>
+    <div class="hero-card card-right reveal-card">
+      <div class="card-label">// impact.score</div>
+      <div class="card-value">∞ / 10</div>
+      <div class="card-sub">Gratitude Index</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 2 — THE RIGHT TIME                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="right-time" class="section">
+    <div class="container">
+      <div class="section-grid">
+        <div class="section-visual">
+          <!-- Blurred / grayscale creative treatment of the same image -->
+          <div class="photo-frame">
+            <img src="teacher.jpg" alt="" class="photo-blur-bg"
+              onerror="this.style.display='none'" />
+            <img src="teacher.jpg" alt="Teacher" class="photo-main"
+              onerror="this.style.background='#1a3328'" />
+            <div class="photo-glow-ring"></div>
+            <div class="photo-badge">2025</div>
+          </div>
+        </div>
+        <div class="section-text">
+          <p class="eyebrow amber">Chapter One</p>
+          <h2 class="section-heading">Sometimes the right teacher arrives<br/><em>at the right time.</em></h2>
+          <p class="body-text">
+            Inspiration doesn't always come from years of knowing someone. Sometimes it takes only a semester — a single class, a set of notes, a way of explaining things — and suddenly the subject that felt impossible starts to make sense.
+          </p>
+          <p class="body-text">
+            That is exactly what this year brought.
+          </p>
+          <!-- Floating stats (like portfolio's stat cards) -->
+          <div class="mini-stats">
+            <div class="mini-stat">
+              <span class="stat-num">1</span>
+              <span class="stat-label">Year<br/>Together</span>
+            </div>
+            <div class="mini-stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Clarity<br/>Gained</span>
+            </div>
+            <div class="mini-stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Impact<br/>Left</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 3 — WHAT I ADMIRE                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="admire" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow amber">// What I Admire</p>
+        <h2 class="section-heading center">The qualities that set<br/><em>a great teacher apart.</em></h2>
+      </div>
+      <div class="cards-grid">
+
+        <div class="adm-card">
+          <div class="adm-icon">📖</div>
+          <h3>Teaching Style</h3>
+          <p>Every concept was broken down with patience and precision — never rushed, never vague. The explanations had a rare clarity.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="adm-card">
+          <div class="adm-icon">✍️</div>
+          <h3>The Notes</h3>
+          <p>Structured, thoughtful, and genuinely useful. Notes that don't just summarise — they actually help you understand and remember.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="adm-card">
+          <div class="adm-icon">🎯</div>
+          <h3>Dedication</h3>
+          <p>The sincerity behind every lesson was visible. Teaching wasn't just a job — it felt like a genuine commitment to every student.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="adm-card">
+          <div class="adm-icon">💡</div>
+          <h3>Motivating Presence</h3>
+          <p>There is a kind of confidence a student gains simply by being taught well. That quiet encouragement meant more than words can say.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="adm-card">
+          <div class="adm-icon">🔍</div>
+          <h3>Depth of Knowledge</h3>
+          <p>Questions were never dismissed. Every "why" was answered with depth, connecting theory to something real and tangible.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="adm-card">
+          <div class="adm-icon">🌿</div>
+          <h3>Calm Authority</h3>
+          <p>A composed, grounded presence in class that made the entire environment feel safe for learning and asking questions.</p>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 4 — THE NOTES                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="notes" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow handwrite">~ A student's notebook ~</p>
+        <h2 class="section-heading center handwrite-head">The Notes That<br/>Helped Me</h2>
+      </div>
+      <div class="notebook-wrap">
+        <div class="notebook">
+          <div class="notebook-rings">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="notebook-page">
+            <div class="note-item">
+              <span class="highlight">Every concept</span> was written with intent — not just for the exam, but for genuine understanding.
+            </div>
+            <div class="note-item">
+              The flow of topics was <span class="highlight">logical and progressive</span>, each page building on the last.
+            </div>
+            <div class="note-item">
+              Diagrams, examples, key points — the notes had <span class="highlight">everything in the right place.</span>
+            </div>
+            <div class="sticky-note">
+              <span class="handwrite-text">"These notes actually made sense — for the first time, so did the subject."</span>
+            </div>
+            <div class="note-item">
+              Before this year, studying felt scattered. After your classes, it felt <span class="highlight">organised and possible.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 5 — LESSONS BEYOND STUDIES         -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="lessons" class="section section-quote">
+    <canvas id="particles-canvas-2"></canvas>
+    <div class="grain"></div>
+    <div class="container narrow">
+      <div class="quote-block">
+        <div class="quote-mark">"</div>
+        <blockquote>
+          Good teachers don't just teach chapters.<br/>
+          They influence <em>confidence</em>, <em>discipline</em>,<br/>
+          and <em>mindset</em> too.
+        </blockquote>
+        <div class="quote-divider"></div>
+        <p class="quote-caption">— Something this year taught me</p>
+      </div>
+      <div class="lessons-grid">
+        <div class="lesson-pill">Confidence in the subject</div>
+        <div class="lesson-pill">Discipline to prepare</div>
+        <div class="lesson-pill">Mindset to keep going</div>
+        <div class="lesson-pill">Clarity of thought</div>
+        <div class="lesson-pill">Respect for the craft</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 6 — MEMORY WALL                    -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="memory" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow amber">// memory_wall.js</p>
+        <h2 class="section-heading center">Moments worth<br/><em>remembering.</em></h2>
+        <p class="section-sub">Tap any card to reveal a memory.</p>
+      </div>
+      <div class="memory-wall">
+
+        <div class="mem-card" data-msg="That first class where everything clicked — a feeling I won't forget.">
+          <div class="mem-icon">📚</div>
+          <div class="mem-label">First Class</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+        <div class="mem-card" data-msg="Opening the notes and realising they actually made sense — relief and gratitude at once.">
+          <div class="mem-icon">📝</div>
+          <div class="mem-label">The Notes</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+        <div class="mem-card" data-msg="A concept explained so clearly, I wrote it down three times just to hold onto it.">
+          <div class="mem-icon">💡</div>
+          <div class="mem-label">Clarity Moment</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+        <div class="mem-card" data-msg="Revising before an exam and feeling prepared — because the teaching made it possible.">
+          <div class="mem-icon">⭐</div>
+          <div class="mem-label">Exam Confidence</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+        <div class="mem-card" data-msg="The quiet realisation: this subject isn't as hard as I thought. It just needed the right teacher.">
+          <div class="mem-icon">🌿</div>
+          <div class="mem-label">Realisation</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+        <div class="mem-card" data-msg="Watching someone who genuinely loves what they teach — it makes you want to learn.">
+          <div class="mem-icon">🎯</div>
+          <div class="mem-label">Inspiration</div>
+          <div class="mem-reveal"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SECTION 7 — FINAL BIRTHDAY MESSAGE         -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="finale" class="section section-finale">
+    <div class="finale-bg">
+      <img src="teacher.jpg" alt="" class="finale-img" id="finale-img"
+        onerror="this.style.display='none'" />
+      <div class="finale-overlay"></div>
+    </div>
+    <canvas id="particles-canvas-3"></canvas>
+    <div class="grain"></div>
+
+    <div class="finale-content">
+      <p class="finale-wish reveal-finale">Wishing you happiness, success, and many more years of inspiring students.</p>
+      <h2 class="finale-title reveal-finale">Happy Birthday<br/><span class="gold">Sir.</span></h2>
+      <div class="finale-divider reveal-finale"></div>
+      <p class="finale-quote reveal-finale">
+        "Not every hero stands on a stage.<br/>
+        Some stand in classrooms."
+      </p>
+      <!-- Confetti will be injected by JS -->
+      <div id="confetti-wrap"></div>
+    </div>
+
+    <!-- Footer -->
+    <div class="tribute-footer">
+      <span>Crafted with</span>
+      <span class="heart">♥</span>
+      <span>and deep respect</span>
+    </div>
+  </section>
+
+  <!-- Audio toggle button -->
+  <button id="audio-toggle" title="Toggle ambient music">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
